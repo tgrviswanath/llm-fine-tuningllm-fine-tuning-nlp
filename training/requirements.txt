@@ -1,0 +1,15 @@
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+pydantic-settings==2.2.1
+transformers==4.41.2
+peft==0.11.1
+bitsandbytes==0.43.1
+accelerate==0.30.1
+datasets==2.19.1
+trl==0.8.6
+torch==2.3.0
+ollama==0.2.1
+evaluate==0.4.2
+rouge-score==0.1.2
+numpy==1.26.4
+pandas==2.2.2

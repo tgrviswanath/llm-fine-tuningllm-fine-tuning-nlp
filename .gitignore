@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+training/outputs/
+node_modules/
+frontend/build/
+.DS_Store
+*.log
