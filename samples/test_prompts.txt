@@ -1,0 +1,39 @@
+### Instruction
+Explain what machine learning is in simple terms.
+### Response
+
+### Instruction
+Write a Python function that reverses a string.
+### Response
+
+### Instruction
+What is the difference between supervised and unsupervised learning?
+### Response
+
+### Instruction
+Summarise the following text in one sentence: Artificial intelligence is transforming industries by automating complex tasks, enabling faster decision-making, and uncovering patterns in large datasets that humans cannot process manually.
+### Response
+
+### Instruction
+Translate the following sentence to French: The weather is beautiful today and I am going for a walk in the park.
+### Response
+
+### Instruction
+Write a short poem about the ocean.
+### Response
+
+### Instruction
+What are the main causes of climate change?
+### Response
+
+### Instruction
+Explain the concept of recursion in programming with an example.
+### Response
+
+### Instruction
+What is the capital city of Australia?
+### Response
+
+### Instruction
+Write a SQL query to find all customers who made a purchase in the last 30 days.
+### Response
