@@ -21,6 +21,11 @@ services:
       retries: 3
 
   backend:
+    deploy:
+      resources:
+        limits:
+          memory: 512m
+          cpus: '0.5'
     build:
       context: ./backend
       dockerfile: ../docker/Dockerfile.backend
@@ -38,6 +43,11 @@ services:
       retries: 3
 
   frontend:
+    deploy:
+      resources:
+        limits:
+          memory: 256m
+          cpus: '0.25'
     build:
       context: ./frontend
       dockerfile: ../docker/Dockerfile.frontend
